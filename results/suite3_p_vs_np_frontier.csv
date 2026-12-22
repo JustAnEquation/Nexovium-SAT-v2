@@ -1,0 +1,8 @@
+group,instance,vars,clauses,v2_st,v2_bt,v2_ms,v2_layer,v2_profile,v2_ver,cert
+Snark_Ham3SAT,petersen_10,240,1661,UNSAT,9,14.11,LayerC_Hybrid_CDCL,CRAFTED_STRUCT,1,"RUP_DRAT: VALID RUP_DRAT CERT (183 steps, core=711)"
+Snark_Ham3SAT,tietze_12,360,2977,UNSAT,45,25.83,LayerC_Hybrid_CDCL,CRAFTED_STRUCT,1,"RUP_DRAT: VALID RUP_DRAT CERT (296 steps, core=1262)"
+Snark_Ham3SAT,flower_snark_J5,1080,14721,UNSAT,17957,3721.22,LayerC_Hybrid_CDCL,CRAFTED_STRUCT,1,RUP_DRAT_EMITTED(18305 steps)
+XOR_Lifted_PHP,lifted_php_4_3,36,100,UNSAT,65,2.92,LayerC_Hybrid_CDCL,CRAFTED_STRUCT,1,"RUP_DRAT: VALID RUP_DRAT CERT (148 steps, core=100)"
+XOR_Lifted_PHP,lifted_php_5_4,60,205,UNSAT,315,21.07,LayerC_Hybrid_CDCL,CRAFTED_STRUCT,1,"RUP_DRAT: VALID RUP_DRAT CERT (768 steps, core=205)"
+XOR_Lifted_PHP,lifted_php_6_5,90,366,UNSAT,514,23.49,LayerC_Hybrid_CDCL,CRAFTED_STRUCT,1,"RUP_DRAT: VALID RUP_DRAT CERT (893 steps, core=366)"
+XOR_Lifted_PHP,lifted_php_7_6,126,595,UNSAT,969,48.92,LayerC_Hybrid_CDCL,CRAFTED_STRUCT,1,"RUP_DRAT: VALID RUP_DRAT CERT (1744 steps, core=595)"

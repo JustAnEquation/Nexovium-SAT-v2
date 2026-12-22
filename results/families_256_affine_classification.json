@@ -1,0 +1,114 @@
+{
+  "total_families": 256,
+  "exact_affine_subspaces": 52,
+  "subspace_by_dim": {
+    "-1": 1,
+    "0": 8,
+    "1": 28,
+    "2": 14,
+    "3": 1
+  },
+  "affine_hull_by_dim": {
+    "-1": 1,
+    "0": 8,
+    "1": 28,
+    "2": 70,
+    "3": 149
+  },
+  "masks_with_proper_affine_hull": 107,
+  "masks_implying_w3_parity_non_unsat": 30,
+  "nexovium_current_xor_masks": 2,
+  "strictly_stronger_f2_count": 10,
+  "strictly_stronger_f2_examples": [
+    {
+      "mask_hex": "0x69",
+      "clauses": 4,
+      "allowed_count": 4,
+      "aff_dim": 2,
+      "nex_allowed": 8,
+      "f2_allowed": 4,
+      "extra_points_pruned_by_f2": 4
+    },
+    {
+      "mask_hex": "0x6B",
+      "clauses": 5,
+      "allowed_count": 3,
+      "aff_dim": 2,
+      "nex_allowed": 4,
+      "f2_allowed": 4,
+      "extra_points_pruned_by_f2": 1
+    },
+    {
+      "mask_hex": "0x6D",
+      "clauses": 5,
+      "allowed_count": 3,
+      "aff_dim": 2,
+      "nex_allowed": 4,
+      "f2_allowed": 4,
+      "extra_points_pruned_by_f2": 1
+    },
+    {
+      "mask_hex": "0x79",
+      "clauses": 5,
+      "allowed_count": 3,
+      "aff_dim": 2,
+      "nex_allowed": 4,
+      "f2_allowed": 4,
+      "extra_points_pruned_by_f2": 1
+    },
+    {
+      "mask_hex": "0x96",
+      "clauses": 4,
+      "allowed_count": 4,
+      "aff_dim": 2,
+      "nex_allowed": 8,
+      "f2_allowed": 4,
+      "extra_points_pruned_by_f2": 4
+    },
+    {
+      "mask_hex": "0x97",
+      "clauses": 5,
+      "allowed_count": 3,
+      "aff_dim": 2,
+      "nex_allowed": 4,
+      "f2_allowed": 4,
+      "extra_points_pruned_by_f2": 1
+    },
+    {
+      "mask_hex": "0x9E",
+      "clauses": 5,
+      "allowed_count": 3,
+      "aff_dim": 2,
+      "nex_allowed": 4,
+      "f2_allowed": 4,
+      "extra_points_pruned_by_f2": 1
+    },
+    {
+      "mask_hex": "0xB6",
+      "clauses": 5,
+      "allowed_count": 3,
+      "aff_dim": 2,
+      "nex_allowed": 4,
+      "f2_allowed": 4,
+      "extra_points_pruned_by_f2": 1
+    },
+    {
+      "mask_hex": "0xD6",
+      "clauses": 5,
+      "allowed_count": 3,
+      "aff_dim": 2,
+      "nex_allowed": 4,
+      "f2_allowed": 4,
+      "extra_points_pruned_by_f2": 1
+    },
+    {
+      "mask_hex": "0xE9",
+      "clauses": 5,
+      "allowed_count": 3,
+      "aff_dim": 2,
+      "nex_allowed": 4,
+      "f2_allowed": 4,
+      "extra_points_pruned_by_f2": 1
+    }
+  ]
+}

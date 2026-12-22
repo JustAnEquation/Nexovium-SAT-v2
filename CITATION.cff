@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "Nexovium-SAT v2.0-research: Tri-Paradigm Certifying ISO C99 Hybrid SAT Solver (Affine F2 + AMO-Clique Cutting Planes + Lookahead/2-SAT-SCC/CDCL)"
+message: "If you use Nexovium-SAT v2.0-research, its Tri-Paradigm certification format, or its empirical proof-complexity analyses in academic work, please cite this release."
+type: software
+authors:
+  - given-names: "Abdessamad"
+    family-names: "S."
+    affiliation: "Student at ENSK"
+license: MIT
+version: "2.0.0-research"
+date-released: "2026-12-22"
+keywords:
+  - sat-solver
+  - proof-complexity
+  - f2-gaussian-elimination
+  - cutting-planes
+  - hamiltonian-cycle
+  - pigeonhole-principle
+  - tseitin-formulas
+  - rup-proof
+  - c99

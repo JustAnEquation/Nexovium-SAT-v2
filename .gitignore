@@ -1,0 +1,12 @@
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+
+# Generated proofs, certificates & solver reports
+*.drat
+*.ncrt
+*_nexovium_result.txt
+
+# C object files
+*.o
+*.obj

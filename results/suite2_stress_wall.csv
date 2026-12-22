@@ -1,0 +1,12 @@
+group,instance,vars,clauses,v1_st,v1_bt,v1_ms,v2_st,v2_bt,v2_ms,speedup,v2_layer,v2_ver,cert
+Stress_PHP,php_15_14,210,1485,TIMEOUT,51450,3002.36,UNSAT,0,2.39,1258.3x,LayerB_CuttingPlanes,1,"CP_CARD: VALID CP_CARD CERT (15 ALO >= 15 vs 14 AMO <= 14, 0 RUP units)"
+Stress_PHP,php_25_24,600,7225,TIMEOUT,19108,3011.17,UNSAT,0,15.02,200.5x,LayerB_CuttingPlanes,1,"CP_CARD: VALID CP_CARD CERT (25 ALO >= 25 vs 24 AMO <= 24, 0 RUP units)"
+Stress_PHP,php_50_49,2450,60075,TIMEOUT,9041,3071.87,UNSAT,0,78.85,39.0x,LayerB_CuttingPlanes,1,"CP_CARD: VALID CP_CARD CERT (50 ALO >= 50 vs 49 AMO <= 49, 0 RUP units)"
+Stress_Tseitin,tseitin_v100_u,150,400,TIMEOUT,60793,3001.41,UNSAT,0,1.47,2035.1x,LayerA_F2_Gaussian,1,"F2_LINEAR: VALID F2_LINEAR CERT (100 eqs, 400 orig clauses -> 0 = 1 mod 2)"
+Stress_Tseitin,tseitin_v300_u,450,1200,TIMEOUT,44564,3003.85,UNSAT,0,2.58,1163.2x,LayerA_F2_Gaussian,1,"F2_LINEAR: VALID F2_LINEAR CERT (300 eqs, 1200 orig clauses -> 0 = 1 mod 2)"
+Stress_Tseitin,tseitin_v500_u,750,2000,TIMEOUT,36558,3002.75,UNSAT,0,3.99,752.7x,LayerA_F2_Gaussian,1,"F2_LINEAR: VALID F2_LINEAR CERT (500 eqs, 2000 orig clauses -> 0 = 1 mod 2)"
+Stress_Ham3SAT,ham_K7_9_even,672,6113,UNSAT,1072,104.34,UNSAT,0,8.03,13.0x,LayerB_CuttingPlanes,1,"CP_CARD: VALID CP_CARD CERT (7 ALO >= 7 vs 6 AMO <= 6, 99 RUP units)"
+Stress_Ham3SAT,ham_K9_11_even,1080,11961,UNSAT,22353,2992.32,UNSAT,0,20.04,149.3x,LayerB_CuttingPlanes,1,"CP_CARD: VALID CP_CARD CERT (9 ALO >= 9 vs 8 AMO <= 8, 163 RUP units)"
+Stress_Ham3SAT,ham_K12_14_even,1872,26313,TIMEOUT,12920,3121.36,UNSAT,0,39.76,78.5x,LayerB_CuttingPlanes,1,"CP_CARD: VALID CP_CARD CERT (12 ALO >= 12 vs 11 AMO <= 11, 289 RUP units)"
+Stress_Ham3SAT,ham_K7_8_odd,585,5011,UNSAT,6092,392.94,UNSAT,0,7.22,54.5x,LayerB_CuttingPlanes,1,CP_CARD: VALID CP_CARD CERT (RUP-Unit Refutation via 100 RUP units)
+Stress_Ham3SAT,ham_K10_11_odd,1197,13819,UNSAT,1013,200.32,UNSAT,0,16.99,11.8x,LayerB_CuttingPlanes,1,CP_CARD: VALID CP_CARD CERT (RUP-Unit Refutation via 201 RUP units)

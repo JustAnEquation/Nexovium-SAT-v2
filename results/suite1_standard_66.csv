@@ -1,0 +1,67 @@
+group,file,v1_st,v1_bt,v1_ms,v2_st,v2_bt,v2_ms,v2_layer,v2_ver,agree,cert
+SATLIB_uf200-860,uf200-01.cnf,SAT,563,206.380,SAT,563,177.862,LayerC_Hybrid_CDCL,1,OK,All 860 clauses satisfied
+SATLIB_uf200-860,uf200-011.cnf,SAT,154,46.336,SAT,154,52.999,LayerC_Hybrid_CDCL,1,OK,All 860 clauses satisfied
+SATLIB_uf200-860,uf200-021.cnf,SAT,1390,432.537,SAT,1390,576.682,LayerC_Hybrid_CDCL,1,OK,All 860 clauses satisfied
+SATLIB_uf200-860,uf200-031.cnf,SAT,29,11.159,SAT,29,15.944,LayerC_Hybrid_CDCL,1,OK,All 860 clauses satisfied
+SATLIB_uf200-860,uf200-041.cnf,SAT,118,38.549,SAT,118,48.949,LayerC_Hybrid_CDCL,1,OK,All 860 clauses satisfied
+SATLIB_uf200-860,uf200-051.cnf,SAT,466,145.172,SAT,466,156.528,LayerC_Hybrid_CDCL,1,OK,All 860 clauses satisfied
+SATLIB_uf200-860,uf200-061.cnf,SAT,4,3.066,SAT,4,4.265,LayerC_Hybrid_CDCL,1,OK,All 860 clauses satisfied
+SATLIB_uf200-860,uf200-071.cnf,SAT,666,208.417,SAT,666,221.002,LayerC_Hybrid_CDCL,1,OK,All 860 clauses satisfied
+SATLIB_uf200-860,uf200-081.cnf,SAT,88,30.912,SAT,88,30.955,LayerC_Hybrid_CDCL,1,OK,All 860 clauses satisfied
+SATLIB_uf200-860,uf200-091.cnf,SAT,158,46.594,SAT,158,52.714,LayerC_Hybrid_CDCL,1,OK,All 860 clauses satisfied
+SATLIB_uuf200-860,uuf200-01.cnf,UNSAT,687,228.637,UNSAT,687,212.205,LayerC_Hybrid_CDCL,1,OK,"RUP_DRAT: VALID RUP_DRAT CERT (3466 steps, core=858)"
+SATLIB_uuf200-860,uuf200-010.cnf,UNSAT,1056,312.712,UNSAT,1056,337.764,LayerC_Hybrid_CDCL,1,OK,"RUP_DRAT: VALID RUP_DRAT CERT (5685 steps, core=860)"
+SATLIB_uuf200-860,uuf200-020.cnf,UNSAT,440,131.742,UNSAT,440,147.853,LayerC_Hybrid_CDCL,1,OK,"RUP_DRAT: VALID RUP_DRAT CERT (2351 steps, core=848)"
+SATLIB_uuf200-860,uuf200-030.cnf,UNSAT,581,168.930,UNSAT,581,180.002,LayerC_Hybrid_CDCL,1,OK,"RUP_DRAT: VALID RUP_DRAT CERT (2978 steps, core=837)"
+SATLIB_uuf200-860,uuf200-040.cnf,UNSAT,592,189.712,UNSAT,592,186.709,LayerC_Hybrid_CDCL,1,OK,"RUP_DRAT: VALID RUP_DRAT CERT (3044 steps, core=856)"
+SATLIB_uuf200-860,uuf200-050.cnf,UNSAT,765,224.348,UNSAT,765,300.522,LayerC_Hybrid_CDCL,1,OK,"RUP_DRAT: VALID RUP_DRAT CERT (3976 steps, core=849)"
+SATLIB_uuf200-860,uuf200-060.cnf,UNSAT,642,181.577,UNSAT,642,197.572,LayerC_Hybrid_CDCL,1,OK,"RUP_DRAT: VALID RUP_DRAT CERT (3382 steps, core=851)"
+SATLIB_uuf200-860,uuf200-070.cnf,UNSAT,651,190.989,UNSAT,651,212.262,LayerC_Hybrid_CDCL,1,OK,"RUP_DRAT: VALID RUP_DRAT CERT (3507 steps, core=853)"
+SATLIB_uuf200-860,uuf200-080.cnf,UNSAT,998,264.183,UNSAT,998,312.728,LayerC_Hybrid_CDCL,1,OK,"RUP_DRAT: VALID RUP_DRAT CERT (4971 steps, core=848)"
+SATLIB_uuf200-860,uuf200-090.cnf,UNSAT,646,179.692,UNSAT,646,198.425,LayerC_Hybrid_CDCL,1,OK,"RUP_DRAT: VALID RUP_DRAT CERT (3378 steps, core=860)"
+SATLIB_uf250-1065,uf250-01.cnf,SAT,218,86.623,SAT,218,94.647,LayerC_Hybrid_CDCL,1,OK,All 1065 clauses satisfied
+SATLIB_uf250-1065,uf250-011.cnf,SAT,2975,1084.039,SAT,2975,1334.741,LayerC_Hybrid_CDCL,1,OK,All 1065 clauses satisfied
+SATLIB_uf250-1065,uf250-021.cnf,SAT,105,49.997,SAT,105,51.551,LayerC_Hybrid_CDCL,1,OK,All 1065 clauses satisfied
+SATLIB_uf250-1065,uf250-031.cnf,SAT,1150,423.608,SAT,1150,454.538,LayerC_Hybrid_CDCL,1,OK,All 1065 clauses satisfied
+SATLIB_uf250-1065,uf250-041.cnf,SAT,801,284.221,SAT,801,303.162,LayerC_Hybrid_CDCL,1,OK,All 1065 clauses satisfied
+SATLIB_uf250-1065,uf250-051.cnf,SAT,2494,973.353,SAT,2494,1096.889,LayerC_Hybrid_CDCL,1,OK,All 1065 clauses satisfied
+SATLIB_uf250-1065,uf250-061.cnf,SAT,1958,663.283,SAT,1958,726.524,LayerC_Hybrid_CDCL,1,OK,All 1065 clauses satisfied
+SATLIB_uf250-1065,uf250-071.cnf,SAT,553,217.135,SAT,553,359.182,LayerC_Hybrid_CDCL,1,OK,All 1065 clauses satisfied
+SATLIB_uf250-1065,uf250-081.cnf,SAT,41,22.553,SAT,41,25.576,LayerC_Hybrid_CDCL,1,OK,All 1065 clauses satisfied
+SATLIB_uf250-1065,uf250-091.cnf,SAT,15,12.803,SAT,15,15.612,LayerC_Hybrid_CDCL,1,OK,All 1065 clauses satisfied
+SATLIB_uuf250-1065,uuf250-01.cnf,UNSAT,4514,1683.182,UNSAT,4514,2073.171,LayerC_Hybrid_CDCL,1,OK,RUP_DRAT_EMITTED(24548st)
+SATLIB_uuf250-1065,uuf250-011.cnf,UNSAT,5474,2113.157,UNSAT,5474,2128.537,LayerC_Hybrid_CDCL,1,OK,RUP_DRAT_EMITTED(29103st)
+SATLIB_uuf250-1065,uuf250-021.cnf,UNSAT,5555,2267.945,UNSAT,5555,2426.688,LayerC_Hybrid_CDCL,1,OK,RUP_DRAT_EMITTED(29991st)
+SATLIB_uuf250-1065,uuf250-031.cnf,UNSAT,6039,2672.192,UNSAT,6039,2408.118,LayerC_Hybrid_CDCL,1,OK,RUP_DRAT_EMITTED(32077st)
+SATLIB_uuf250-1065,uuf250-041.cnf,UNSAT,4089,1757.361,UNSAT,4089,1718.249,LayerC_Hybrid_CDCL,1,OK,RUP_DRAT_EMITTED(22097st)
+SATLIB_uuf250-1065,uuf250-051.cnf,UNSAT,7674,3031.097,UNSAT,7674,3248.414,LayerC_Hybrid_CDCL,1,OK,RUP_DRAT_EMITTED(40017st)
+SATLIB_uuf250-1065,uuf250-061.cnf,UNSAT,6213,2322.461,UNSAT,6213,2709.851,LayerC_Hybrid_CDCL,1,OK,RUP_DRAT_EMITTED(32969st)
+SATLIB_uuf250-1065,uuf250-071.cnf,UNSAT,6036,2210.978,UNSAT,6036,2526.819,LayerC_Hybrid_CDCL,1,OK,RUP_DRAT_EMITTED(30869st)
+SATLIB_uuf250-1065,uuf250-081.cnf,UNSAT,4575,1702.917,UNSAT,4575,1943.261,LayerC_Hybrid_CDCL,1,OK,RUP_DRAT_EMITTED(23770st)
+SATLIB_uuf250-1065,uuf250-091.cnf,UNSAT,3475,1278.384,UNSAT,3475,1591.115,LayerC_Hybrid_CDCL,1,OK,RUP_DRAT_EMITTED(18491st)
+PHP_UNSAT,php_7_6.cnf,UNSAT,236,23.009,UNSAT,0,1.160,LayerB_CuttingPlanes,1,OK,"CP_CARD: VALID CP_CARD CERT (7 ALO >= 7 vs 6 AMO <= 6, 0 RUP units)"
+PHP_UNSAT,php_8_7.cnf,UNSAT,3196,286.187,UNSAT,0,2.126,LayerB_CuttingPlanes,1,OK,"CP_CARD: VALID CP_CARD CERT (8 ALO >= 8 vs 7 AMO <= 7, 0 RUP units)"
+PHP_UNSAT,php_9_8.cnf,UNSAT,18582,1897.321,UNSAT,0,0.940,LayerB_CuttingPlanes,1,OK,"CP_CARD: VALID CP_CARD CERT (9 ALO >= 9 vs 8 AMO <= 8, 0 RUP units)"
+Tseitin_3reg,tseitin_3reg_v20_sat.cnf,SAT,0,0.344,SAT,0,0.804,LayerC_Hybrid_CDCL,1,OK,All 80 clauses satisfied
+Tseitin_3reg,tseitin_3reg_v20_unsat.cnf,UNSAT,121,9.926,UNSAT,0,2.000,LayerA_F2_Gaussian,1,OK,"F2_LINEAR: VALID F2_LINEAR CERT (20 eqs, 80 orig clauses -> 0 = 1 mod 2)"
+Tseitin_3reg,tseitin_3reg_v24_sat.cnf,SAT,0,0.476,SAT,0,0.975,LayerC_Hybrid_CDCL,1,OK,All 96 clauses satisfied
+Tseitin_3reg,tseitin_3reg_v24_unsat.cnf,UNSAT,465,23.113,UNSAT,0,0.897,LayerA_F2_Gaussian,1,OK,"F2_LINEAR: VALID F2_LINEAR CERT (24 eqs, 96 orig clauses -> 0 = 1 mod 2)"
+Tseitin_3reg,tseitin_3reg_v28_sat.cnf,SAT,0,0.401,SAT,0,0.855,LayerC_Hybrid_CDCL,1,OK,All 112 clauses satisfied
+Tseitin_3reg,tseitin_3reg_v28_unsat.cnf,UNSAT,171,12.820,UNSAT,0,0.719,LayerA_F2_Gaussian,1,OK,"F2_LINEAR: VALID F2_LINEAR CERT (28 eqs, 112 orig clauses -> 0 = 1 mod 2)"
+Tseitin_3reg,tseitin_3reg_v32_sat.cnf,SAT,0,0.442,SAT,0,3.537,LayerC_Hybrid_CDCL,1,OK,All 128 clauses satisfied
+Tseitin_3reg,tseitin_3reg_v32_unsat.cnf,UNSAT,3995,235.861,UNSAT,0,0.619,LayerA_F2_Gaussian,1,OK,"F2_LINEAR: VALID F2_LINEAR CERT (32 eqs, 128 orig clauses -> 0 = 1 mod 2)"
+GCP_Coloring,gcp_flat3_v100_sat.cnf,SAT,1,11.376,SAT,1,11.199,LayerC_Hybrid_CDCL,1,OK,All 1105 clauses satisfied
+GCP_Coloring,gcp_flat3_v150_sat.cnf,SAT,7,7.886,SAT,7,12.696,LayerC_Hybrid_CDCL,1,OK,All 1656 clauses satisfied
+GCP_Coloring,gcp_flat4_v80_sat.cnf,SAT,2,4.964,SAT,2,13.722,LayerC_Hybrid_CDCL,1,OK,All 1968 clauses satisfied
+GCP_Coloring,gcp_mycielski4_3c_unsat.cnf,UNSAT,5,0.936,UNSAT,5,1.588,LayerC_Hybrid_CDCL,1,OK,"RUP_DRAT: VALID RUP_DRAT CERT (26 steps, core=73)"
+GCP_Coloring,gcp_mycielski5_4c_unsat.cnf,UNSAT,198,158.462,UNSAT,191,82.109,LayerC_Hybrid_CDCL,1,OK,"RUP_DRAT: VALID RUP_DRAT CERT (828 steps, core=374)"
+GCP_Coloring,gcp_mycielski5_5c_sat.cnf,SAT,0,2.561,SAT,0,4.660,LayerC_Hybrid_CDCL,1,OK,All 608 clauses satisfied
+GCP_Coloring,gcp_rand3_v60_unsat.cnf,UNSAT,1,2.820,UNSAT,1,3.070,LayerC_Hybrid_CDCL,1,OK,"RUP_DRAT: VALID RUP_DRAT CERT (8 steps, core=43)"
+GCP_Coloring,gcp_rand3_v80_unsat.cnf,UNSAT,2,3.861,UNSAT,2,4.438,LayerC_Hybrid_CDCL,1,OK,"RUP_DRAT: VALID RUP_DRAT CERT (30 steps, core=226)"
+NQueens_SAT,nqueens_16.cnf,SAT,3,10.356,SAT,3,17.719,LayerC_Hybrid_CDCL,1,OK,All 6336 clauses satisfied
+NQueens_SAT,nqueens_24.cnf,SAT,258,51.024,SAT,258,127.518,LayerC_Hybrid_CDCL,1,OK,All 21920 clauses satisfied
+NQueens_SAT,nqueens_32.cnf,SAT,106,186.681,SAT,106,182.028,LayerC_Hybrid_CDCL,1,OK,All 52608 clauses satisfied
+NQueens_SAT,nqueens_40.cnf,SAT,100,233.707,SAT,100,378.926,LayerC_Hybrid_CDCL,1,OK,All 103520 clauses satisfied
+Sudoku_9x9,sudoku_hard_22c.cnf,SAT,0,14.257,SAT,0,30.043,LayerC_Hybrid_CDCL,1,OK,All 12005 clauses satisfied
+Sudoku_9x9,sudoku_inkala_21c.cnf,SAT,9,16.321,SAT,9,29.471,LayerC_Hybrid_CDCL,1,OK,All 12009 clauses satisfied
+Sudoku_9x9,sudoku_min_17c.cnf,SAT,0,10.191,SAT,0,21.780,LayerC_Hybrid_CDCL,1,OK,All 12005 clauses satisfied
