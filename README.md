@@ -4,6 +4,7 @@
 [![Standard: ISO C99](https://img.shields.io/badge/Standard-ISO%20C99-blue.svg)](src/nexovium_sat_v2.c)
 [![Dependencies: Zero](https://img.shields.io/badge/Dependencies-Zero-brightgreen.svg)](src/nexovium_sat_v2.c)
 [![Verification: 25/25 Passed](https://img.shields.io/badge/Verification-25%2F25%20Passed-success.svg)](scripts/test_suite.py)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25542920.svg)](https://doi.org/10.5281/zenodo.25542920)
 
 **Author:** Abdessamad S. *(Student at ENSK)*
 
