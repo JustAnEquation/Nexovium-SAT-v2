@@ -82,3 +82,15 @@ python scripts/reproduce_results.py
 - [`scripts/tri_cert_checker.py`](scripts/tri_cert_checker.py) & [`scripts/proof_checker.py`](scripts/proof_checker.py) — Independent pure-Python certificate verifiers.
 - [`scripts/test_suite.py`](scripts/test_suite.py) & [`scripts/reproduce_results.py`](scripts/reproduce_results.py) — Automated 25-case test suite and reproducibility runner.
 - [`results/BENCHMARK_SUMMARY.md`](results/BENCHMARK_SUMMARY.md) & `results/*.csv`, `results/*.json` — Full verified experimental data.
+
+
+
+---
+
+## Author Contribution & AI Assistance Statement
+
+In the interest of full academic transparency:
+
+- **Original Mathematical Concept & Direction (`Abdessamad S.`, Student at ENSK):** Conceived the foundational pen-and-paper ideas behind Nexovium-SAT—specifically **Layer-0 structural preprocessing**, the **3-SAT and 2-SAT family classifications**, and the **structural graph/tree reduction framework** linking 3-SAT and 2-SAT—and defined the research goals of this project (investigating algebraic/logical formulations of 3-SAT, Hamiltonian Cycle $\to$ 3-SAT reductions, and empirical boundaries related to $P$ vs $NP$).
+- **AI-Assisted Implementation & Drafting:** The `v2.0-research` ISO C99 extensions (Layer A $\mathbb{F}_2$ Gaussian elimination, Layer B Tseitin-sum & AMO-clique Cutting Planes), the Python certificate verifiers and benchmark scripts, and the English drafting of `PAPER_AND_MATHEMATICAL_GUIDE.md` were developed with substantial assistance from an AI coding and research assistant under the author's direction.
+- **Independent Verification:** No empirical or mathematical claim in this repository relies on unverified AI output—every SAT assignment is checked directly against the original DIMACS clauses, every UNSAT proof (`F2_LINEAR`, `CP_CARD`, and `RUP_DRAT`) is verified by standalone checkers (`scripts/tri_cert_checker.py`, `scripts/proof_checker.py`), and all 256-family counts and benchmarks are deterministically reproducible via `scripts/reproduce_results.py`.
