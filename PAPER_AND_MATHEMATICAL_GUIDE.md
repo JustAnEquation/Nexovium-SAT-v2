@@ -184,3 +184,16 @@ python scripts/reproduce_results.py
 1. **Standardized `VeriPB` Proof Logging:** Export all three layers (`F2_LINEAR` + `CP_CARD` + `RUP_DRAT`) into a single unified **VeriPB** pseudo-Boolean proof format accepted by SAT Competition certification tracks.
 2. **Functional Gate Extraction (Breaking XOR-Lifted PHP):** Detect two-sided/one-sided XOR gate definitions and lift them to Extended-Resolution auxiliary definitions before running Layer B.
 3. **CNF Automorphism Symmetry Breaking:** Automatically break graph/permutation symmetries on cubic Snarks (`Flower Snark J_5`, `Blanuša Snarks`) to shrink search depth by another order of magnitude.
+
+
+
+
+---
+
+## Author Contribution & AI Assistance Statement
+
+In the interest of full academic transparency:
+
+- **Original Mathematical Concept & Direction (`Abdessamad S.`, Student at ENSK):** Conceived the foundational pen-and-paper ideas behind Nexovium-SAT—specifically **Layer-0 structural preprocessing**, the **3-SAT and 2-SAT family classifications**, and the **structural graph/tree reduction framework** linking 3-SAT and 2-SAT—and defined the research goals of this project (investigating algebraic/logical formulations of 3-SAT, Hamiltonian Cycle $\to$ 3-SAT reductions, and empirical boundaries related to $P$ vs $NP$).
+- **AI-Assisted Implementation & Drafting:** The `v2.0-research` ISO C99 extensions (Layer A $\mathbb{F}_2$ Gaussian elimination, Layer B Tseitin-sum & AMO-clique Cutting Planes), the Python certificate verifiers and benchmark scripts, and the English drafting of `PAPER_AND_MATHEMATICAL_GUIDE.md` were developed with substantial assistance from an AI coding and research assistant under the author's direction.
+- **Independent Verification:** No empirical or mathematical claim in this repository relies on unverified AI output—every SAT assignment is checked directly against the original DIMACS clauses, every UNSAT proof (`F2_LINEAR`, `CP_CARD`, and `RUP_DRAT`) is verified by standalone checkers (`scripts/tri_cert_checker.py`, `scripts/proof_checker.py`), and all 256-family counts and benchmarks are deterministically reproducible via `scripts/reproduce_results.py`.
